@@ -14,11 +14,10 @@
 
 Microsoft Outlook is an email client and productivity tool by Microsoft. It lets users send and receive emails, manage calendars, contacts, tasks, and notes such as a to-do list. It is available as a desktop app, web service (Outlook.com), and mobile app, and it is widely used for professional communication and scheduling.
 
+##### **Figure 1: The Outlook Desktop Application**
 
-<div align="center">
-    Figure 1: The Outlook Desktop Application
-</div> 
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/outlook.jpg)
+
 
 
 ##
