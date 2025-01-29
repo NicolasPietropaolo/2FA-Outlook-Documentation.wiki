@@ -18,7 +18,7 @@ Microsoft Outlook is an email client and productivity tool by Microsoft. It lets
 <div align="center">
     Figure 1: The Outlook Desktop Application
 </div> 
-![image](https://github.com/NicolasPietropaolo/Technical-Writing-Sample/blob/main/computer.jpg)
+![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/outlook.jpg)
 
 
 ##
