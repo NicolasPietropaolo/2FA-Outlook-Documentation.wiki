@@ -43,3 +43,17 @@ How 2FA Works:
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/Screenshot%202025-01-29%20091518.png)
 
 ## Enable Two-Step Verification
+
+1. Click on the link in the top right corner of your Outlook Environment to start the 2FA setup process 
+
+##### **Figure 3: 2FA Setup Link**
+
+![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa.PNG)
+
+2. Scroll down to the  **"Additional Security"** section.
+
+3. Click **"Turn on"** for Two-Step Verification.
+
+
+
+4. Microsoft will show an explanation of how 2FA works. Click **"Next"**.
