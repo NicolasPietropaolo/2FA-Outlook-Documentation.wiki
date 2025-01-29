@@ -18,7 +18,7 @@ Microsoft Outlook is an email client and productivity tool by Microsoft. It lets
 
 ##### **Figure 1: The Outlook Desktop Application**
 
-![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/outlook.jpg)
+![image]()
 
 
 ## What is Two-Factor Authentication (2FA)
