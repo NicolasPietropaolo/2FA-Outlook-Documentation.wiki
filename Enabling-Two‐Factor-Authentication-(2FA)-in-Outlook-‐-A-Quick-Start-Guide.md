@@ -54,6 +54,7 @@ How 2FA Works:
 
 3. Click **"Turn on"** for Two-Step Verification.
 
-
+##### **Figure 4: Two-Step Verification Link to Turn On**
+![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa%202.PNG)
 
 4. Microsoft will show an explanation of how 2FA works. Click **"Next"**.
