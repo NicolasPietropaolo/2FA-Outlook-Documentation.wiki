@@ -86,5 +86,8 @@ Microsoft allows multiple options for two-factor authentication:
 1. Select "Phone number" as your 2FA method.
 2. Enter your mobile number and select "Text" or "Call".
 
+##### Figure 8: Phone Number 2FA Method
+
+![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa7.png)
 
 3. Enter the code you receive and click Next.
