@@ -19,13 +19,8 @@ Microsoft Outlook is an email client and productivity tool by Microsoft. It lets
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/outlook.jpg)
 
 
-
 ## What is Two-Factor Authentication (2FA)
 
-Two-Factor Authentication (2FA) is a security process that requires two forms of verification to access an account. It adds an extra layer of protection beyond just a password.
-
-
-What is Two-Factor Authentication (2FA)?
 Two-Factor Authentication (2FA) is a security process that requires two forms of verification to access an account. It adds an extra layer of protection beyond just a password.
 
 How 2FA Works:
@@ -34,4 +29,8 @@ How 2FA Works:
     - A code sent via SMS/email
     - An authenticator app (e.g., Google Authenticator, Microsoft Authenticator)
     - A biometric scan (fingerprint or facial recognition)
+
+## Why Use 2FA
+
+2FA adds extra security by requiring two steps to log in to your account. Even if someone steals your password, they cannot access your account without the second factor. This helps prevent unauthorized access, protects sensitive data, and reduces the risk of hacking, which is why many services including  banks, email providers, and workplace systems, use 2FA to enhance security.
 
