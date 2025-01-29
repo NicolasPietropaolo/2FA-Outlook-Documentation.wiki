@@ -72,6 +72,8 @@ Microsoft allows multiple options for two-factor authentication:
     - Apple App Store (iOS)
 2. Open the app and select "Add Account" → "Work or school account".
 
+##### Figure 6: Microsoft Authenticator App Screen 
+![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa4.png)
 
 3. Scan the QR code displayed on your Microsoft security settings page.
 4. Click Next and approve the test sign-in.
