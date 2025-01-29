@@ -5,7 +5,7 @@
 
 3. [Why Enable Two-Factor Authentication (2FA)](#Why-Enable-Two-Factor-Authentication)
 
-4. [Additional Information - YouTube Video](#Additional-Information---YouTube-Video)
+4. [Enable Two-Step Verification](#Enable-Two---Step-Verification)
 
 5. [Contact Information](#Contact-Information)
 
@@ -42,4 +42,4 @@ How 2FA Works:
 
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/Screenshot%202025-01-29%20091518.png)
 
-
+## Enable Two-Step Verification
