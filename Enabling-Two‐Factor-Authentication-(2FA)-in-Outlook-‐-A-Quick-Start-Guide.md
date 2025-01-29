@@ -99,3 +99,6 @@ Microsoft allows multiple options for two-factor authentication:
 ### Disable 2FA
 
 2FA can be disabled at any time by going to Microsoft Security Settings and turning off Two-Step Verification
+
+##### Figure 9: Disable 2FA
+![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa9.PNG)
