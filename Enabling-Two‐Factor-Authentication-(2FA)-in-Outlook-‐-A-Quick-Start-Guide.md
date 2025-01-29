@@ -9,7 +9,7 @@
    - [Choose Your 2FA Method](#Choose-Your-2FA-Method)
 
 3. [Troubleshooting & FAQs](#Troubleshooting-Your-&-FAQs)
-   - [Disable 2FA](#Disable-2FA)
+   - [How to Disable 2FA](#How-to-Disable-2FA)
 
 ## Concepts
 
