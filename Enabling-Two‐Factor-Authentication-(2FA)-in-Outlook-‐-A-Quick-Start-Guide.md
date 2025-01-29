@@ -58,3 +58,6 @@ How 2FA Works:
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa%202.PNG)
 
 4. Microsoft will show an explanation of how 2FA works. Click **"Next"**.
+
+##### Figure 5: **"Next"** Link to Click
+![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa%203.PNG)
