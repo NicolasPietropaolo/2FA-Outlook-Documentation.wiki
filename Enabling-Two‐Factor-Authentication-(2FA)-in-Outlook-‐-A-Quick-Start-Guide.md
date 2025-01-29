@@ -1,15 +1,17 @@
 # Table of Contents
-1. [What is Microsoft Outlook](#What-is-Microsoft-Outlook)
+1. [Concepts](#Concepts)
+   - [What is Microsoft Outlook](#What-is-Microsoft-Outlook)
+   - [What is Two-Factor Authentication (2FA)](#What-is-Two---Factor-Authentication)
+   - [Why Enable Two-Factor Authentication (2FA)](#Why-Enable-Two-Factor-Authentication)
 
-2. [What is Two-Factor Authentication (2FA)](#What-is-Two---Factor-Authentication)
+2. [Task](#Tasks)
+   - [Enable Two-Step Verification](#Enable-Two---Step-Verification)
+   - [Choose Your 2FA Method](#Choose-Your-2FA-Method)
 
-3. [Why Enable Two-Factor Authentication (2FA)](#Why-Enable-Two-Factor-Authentication)
+3. [Troubleshooting & FAQs](#Troubleshooting-Your-&-FAQs)
+   - [Disable 2FA](#Disable-2FA)
 
-4. [Enable Two-Step Verification](#Enable-Two---Step-Verification)
-
-5. [Step 3: Choose Your 2FA Method](#Choose-Your-2FA-Method)
-
-6. [Troubleshooting & FAQs](#Troubleshooting-Your-&-FAQs)
+## Concepts
 
 ### What is Microsoft Outlook?
 
@@ -31,11 +33,13 @@ How 2FA Works:
     - An authenticator app (e.g., Google Authenticator, Microsoft Authenticator)
     - A biometric scan (fingerprint or facial recognition)
 
-## Why Use 2FA
+### Why Use 2FA
 
 2FA adds extra security by requiring two steps to log in to your account. Even if someone steals your password, they cannot access your account without the second factor. This helps prevent unauthorized access, protects sensitive data, and reduces the risk of hacking, which is why many services including  banks, email providers, and workplace systems, use 2FA to enhance security.
 
-## Sign in to Your Microsoft Account
+## Tasks
+
+### Sign in to Your Microsoft Account
 1. Open a web browser and go to Microsoft Security Settings by using the given link - https://account.microsoft.com/security 
 2. Sign in using your Outlook email and password.
 
@@ -43,7 +47,7 @@ How 2FA Works:
 
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/Screenshot%202025-01-29%20091518.png)
 
-## Enable Two-Step Verification
+### Enable Two-Step Verification
 
 1. Click on the link in the top right corner of your Outlook Environment to start the 2FA setup process 
 
@@ -63,11 +67,11 @@ How 2FA Works:
 ##### Figure 5: **"Next"** Link to Click
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa%203.PNG)
 
-5. ## Choose Your 2FA Method
+5. ### Choose Your 2FA Method
 
 Microsoft allows multiple options for two-factor authentication:
 
-### Option 1: Use an Authenticator App (Recommended)
+#### Option 1: Use an Authenticator App (Recommended)
 1. Download the Microsoft Authenticator app on your phone:
     - Google Play Store (Android)
     - Apple App Store (iOS)
@@ -83,7 +87,7 @@ Microsoft allows multiple options for two-factor authentication:
 
 4. Click Next and approve the test sign-in.
 
-### Option 2: Use a Phone Number (SMS/Call)
+#### Option 2: Use a Phone Number (SMS/Call)
 1. Select "Phone number" as your 2FA method.
 2. Enter your mobile number and select "Text" or "Call".
 
