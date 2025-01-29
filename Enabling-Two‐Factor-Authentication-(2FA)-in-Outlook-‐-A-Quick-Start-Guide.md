@@ -7,7 +7,7 @@
 
 4. [Enable Two-Step Verification](#Enable-Two---Step-Verification)
 
-5. [Contact Information](#Contact-Information)
+5. [Step 3: Choose Your 2FA Method](#Choose-Your-2FA-Method)
 
 
 ## What is Microsoft Outlook?
@@ -61,3 +61,19 @@ How 2FA Works:
 
 ##### Figure 5: **"Next"** Link to Click
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa%203.PNG)
+
+5. ## Choose Your 2FA Method
+
+Microsoft allows multiple options for two-factor authentication:
+
+### Option 1: Use an Authenticator App (Recommended)
+1. Download the Microsoft Authenticator app:
+    - Google Play Store (Android)
+    - Apple App Store (iOS)
+2. Open the app and select "Add Account" → "Work or school account".
+3. Scan the QR code displayed on your Microsoft security settings page.
+4. Click Next and approve the test sign-in.
+Option 2: Use a Phone Number (SMS/Call)
+Select "Phone number" as your 2FA method.
+Enter your mobile number and select "Text" or "Call".
+Enter the code you receive and click Next.
