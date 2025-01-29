@@ -5,9 +5,9 @@
 
 3. [Why Enable Two-Factor Authentication (2FA)](#Why-Enable-Two-Factor-Authentication)
 
-3. [Additional Information - YouTube Video](#Additional-Information---YouTube-Video)
+4. [Additional Information - YouTube Video](#Additional-Information---YouTube-Video)
 
-4. [Contact Information](#Contact-Information)
+5. [Contact Information](#Contact-Information)
 
 
 ## What is Microsoft Outlook?
@@ -33,4 +33,9 @@ How 2FA Works:
 ## Why Use 2FA
 
 2FA adds extra security by requiring two steps to log in to your account. Even if someone steals your password, they cannot access your account without the second factor. This helps prevent unauthorized access, protects sensitive data, and reduces the risk of hacking, which is why many services including  banks, email providers, and workplace systems, use 2FA to enhance security.
+
+## Sign in to Your Microsoft Account
+1. Open a web browser and go to Microsoft Security Settings - https://account.microsoft.com/security .
+Sign in using your Outlook email and password.
+Click on "Advanced security options" under the Security section.
 
