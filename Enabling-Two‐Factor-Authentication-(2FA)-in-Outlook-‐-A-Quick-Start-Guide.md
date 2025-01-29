@@ -71,8 +71,12 @@ Microsoft allows multiple options for two-factor authentication:
     - Google Play Store (Android)
     - Apple App Store (iOS)
 2. Open the app and select "Add Account" → "Work or school account".
+
+
 3. Scan the QR code displayed on your Microsoft security settings page.
 4. Click Next and approve the test sign-in.
+
+
 Option 2: Use a Phone Number (SMS/Call)
 Select "Phone number" as your 2FA method.
 Enter your mobile number and select "Text" or "Call".
