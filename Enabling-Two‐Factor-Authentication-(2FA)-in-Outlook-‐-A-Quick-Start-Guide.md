@@ -38,4 +38,8 @@ How 2FA Works:
 1. Open a web browser and go to Microsoft Security Settings by using the given link - https://account.microsoft.com/security 
 2. Sign in using your Outlook email and password.
 
+##### **Figure 2: Security Section After Outlook Sign In Through Link Provided**
+
+![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/Screenshot%202025-01-29%20091518.png)
+
 
