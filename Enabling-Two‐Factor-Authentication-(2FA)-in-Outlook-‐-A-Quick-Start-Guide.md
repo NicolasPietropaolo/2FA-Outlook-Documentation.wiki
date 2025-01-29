@@ -35,7 +35,7 @@ How 2FA Works:
 2FA adds extra security by requiring two steps to log in to your account. Even if someone steals your password, they cannot access your account without the second factor. This helps prevent unauthorized access, protects sensitive data, and reduces the risk of hacking, which is why many services including  banks, email providers, and workplace systems, use 2FA to enhance security.
 
 ## Sign in to Your Microsoft Account
-1. Open a web browser and go to Microsoft Security Settings - https://account.microsoft.com/security .
-Sign in using your Outlook email and password.
-Click on "Advanced security options" under the Security section.
+1. Open a web browser and go to Microsoft Security Settings by using the given link - https://account.microsoft.com/security 
+2. Sign in using your Outlook email and password.
+
 
