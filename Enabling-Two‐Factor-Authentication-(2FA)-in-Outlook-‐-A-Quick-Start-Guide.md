@@ -9,6 +9,8 @@
 
 5. [Step 3: Choose Your 2FA Method](#Choose-Your-2FA-Method)
 
+6. [Troubleshooting & FAQs](#Troubleshooting-Your-&-FAQs)
+
 
 ## What is Microsoft Outlook?
 
@@ -91,3 +93,9 @@ Microsoft allows multiple options for two-factor authentication:
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa7.png)
 
 3. Enter the code you receive and click Next.
+
+## Troubleshooting & FAQs
+
+### Disable 2FA
+
+2FA can be disabled at any time by going to Microsoft Security Settings and turning off Two-Step Verification
