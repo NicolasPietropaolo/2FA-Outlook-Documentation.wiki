@@ -67,7 +67,7 @@ How 2FA Works:
 Microsoft allows multiple options for two-factor authentication:
 
 ### Option 1: Use an Authenticator App (Recommended)
-1. Download the Microsoft Authenticator app:
+1. Download the Microsoft Authenticator app on your phone:
     - Google Play Store (Android)
     - Apple App Store (iOS)
 2. Open the app and select "Add Account" → "Work or school account".
@@ -76,10 +76,15 @@ Microsoft allows multiple options for two-factor authentication:
 ![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/2fa4444.png)
 
 3. Scan the QR code displayed on your Microsoft security settings page.
+
+##### Figure 7: Microsoft QR Code Example
+![image](https://github.com/NicolasPietropaolo/2FA-Outlook-Documentation/blob/main/qrcodee.jpg)
+
 4. Click Next and approve the test sign-in.
 
+### Option 2: Use a Phone Number (SMS/Call)
+1. Select "Phone number" as your 2FA method.
+2. Enter your mobile number and select "Text" or "Call".
 
-Option 2: Use a Phone Number (SMS/Call)
-Select "Phone number" as your 2FA method.
-Enter your mobile number and select "Text" or "Call".
-Enter the code you receive and click Next.
+
+3. Enter the code you receive and click Next.
