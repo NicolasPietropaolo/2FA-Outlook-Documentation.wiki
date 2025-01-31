@@ -4,7 +4,7 @@
    - [What is Two-Factor Authentication (2FA)](#What-is-Two---Factor-Authentication)
    - [Why Enable Two-Factor Authentication (2FA)](#Why-Enable-Two-Factor-Authentication)
 
-2. [Task](#Tasks)
+2. [Task](#Task)
    - [Enable Two-Step Verification](#Enable-Two---Step-Verification)
    - [Choose Your 2FA Method](#Choose-Your-2FA-Method)
 
@@ -37,7 +37,7 @@ How 2FA Works:
 
 2FA adds extra security by requiring two steps to log in to your account. Even if someone steals your password, they cannot access your account without the second factor. This helps prevent unauthorized access, protects sensitive data, and reduces the risk of hacking, which is why many services including  banks, email providers, and workplace systems, use 2FA to enhance security.
 
-## Tasks
+## Task
 
 ### Sign in to Your Microsoft Account
 1. Open a web browser and go to Microsoft Security Settings by using the given link - https://account.microsoft.com/security 
